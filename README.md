@@ -22,7 +22,7 @@ Federal Institute of Education, Science, and Technology of Santa Catarina (IFSC)
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="45" title="AWS"> &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original-wordmark.svg" width="45" title="Git"> &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-plain-wordmark.svg" width="45" title="NumPy"> &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pandas/pandas-original-wordmark.svg" width="45" title="Pandas"> &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/pandas/E70488" width="40" title="Pandas"> &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pytorch/pytorch-plain-wordmark.svg" width="45" title="PyTorch"> &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/blender/blender-original.svg" width="45" title="Blender"> &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/matlab/matlab-original.svg" width="45" title="MATLAB"> &nbsp;&nbsp;&nbsp;
