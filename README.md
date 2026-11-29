@@ -3,59 +3,44 @@
   <img src="https://raw.githubusercontent.com/iasmiin/iasmiin/main/cat-animation.gif" width="125">
 </p>
 
+## About Me &nbsp; <img src="https://raw.githubusercontent.com/iasmiin/iasmiin/main/rocket.svg" width="25">
+
+Backend developer and Mechatronics Engineer. I turn operational challenges into software, with experience in geospatial data and optimization algorithms.
+
 ## Education &nbsp; <img src="https://raw.githubusercontent.com/iasmiin/iasmiin/main/education.svg" width="27">
-- **Bachelor’s Degree in Mechatronics Engineering**\
+- **Bachelor's Degree in Mechatronics Engineering**\
 Federal Institute of Education, Science, and Technology of Santa Catarina (IFSC)
 
 ## Languages & Tools &nbsp; <img src="https://raw.githubusercontent.com/iasmiin/iasmiin/main/notebook.svg" width="25">
 
 <div align="">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" width="45"> &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-plain-wordmark.svg" width="45"> &nbsp;&nbsp;&nbsp;          
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original-wordmark.svg" width="45"> &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-plain-wordmark.svg" width="45"> &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original-wordmark.svg" width="45"> &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-plain-wordmark.svg" width="45"> &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" width="45"> &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg" width="45"> &nbsp;&nbsp;&nbsp;      
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-plain-wordmark.svg" width="45"> &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-plain-wordmark.svg" width="45"> &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg" width="45"> 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original-wordmark.svg" width="45" title="Python"> &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original-wordmark.svg" width="45" title="FastAPI"> &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-plain-wordmark.svg" width="45" title="PostgreSQL / PostGIS"> &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/qgis/589632" width="40" title="QGIS"> &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original-wordmark.svg" width="45" title="Docker"> &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="45" title="AWS"> &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original-wordmark.svg" width="45" title="Git"> &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-plain-wordmark.svg" width="45" title="NumPy"> &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pandas/pandas-original-wordmark.svg" width="45" title="Pandas"> &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pytorch/pytorch-plain-wordmark.svg" width="45" title="PyTorch"> &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/blender/blender-original.svg" width="45" title="Blender"> &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/matlab/matlab-original.svg" width="45" title="MATLAB"> &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/labview/labview-original.svg" width="45" title="LabVIEW">
 </div>
 
-## My Career Path &nbsp; <img src="https://raw.githubusercontent.com/iasmiin/iasmiin/main/rocket.svg" width="25">
+## What I'm Working On &nbsp; <img src="https://raw.githubusercontent.com/iasmiin/iasmiin/main/bar-chart.svg" width="22">
 
-Throughout my academic journey, I actively participated in several projects focused on process automation using computational tools. 
+<img src="https://raw.githubusercontent.com/iasmiin/iasmiin/main/globe.png" width="15"> &nbsp; **Route Optimization and Geospatial Data** → Building the backend and routing engine of a waste collection planning platform: waste generation estimates for each address from official census data (IBGE), fleet scenario comparison and optimized routes with VROOM and OpenRouteService.
 
-### **Past Projects**  
-- **Position Control and Supervision System**: Contributed to a position control and supervision system for a servopneumatic setup, using MATLAB to implement advanced methods for system identification. [Details](#).  
-- **Blender Data Generation Tool**: Created a Python tool to generate and organize augmented synthetic data for training deep learning models. [Repository](https://github.com/iasmiin/blender-data-generation-tool).  
-- **Data Science Studies**: Explored data analysis and manipulation using libraries like NumPy and Pandas. [Related Studies](#).  
-- **Deep Learning with PyTorch**: Studied neural networks and training methodologies. [Related Studies](#).
+<img src="https://raw.githubusercontent.com/iasmiin/iasmiin/main/bar-chart.svg" width="15"> &nbsp; **Backend Development** → Python APIs with FastAPI, spatial SQL with PostgreSQL/PostGIS and pgRouting, and integrations with external platforms.
 
-### **Currently, my professional focus includes:**
+<img src="https://raw.githubusercontent.com/iasmiin/iasmiin/main/cloud.png" width="15.5"> &nbsp; **Cloud Deployment** → Containerized services with Docker, deployed on AWS.
 
-<img src="https://raw.githubusercontent.com/iasmiin/iasmiin/main/globe.png" width="15"> &nbsp; **Development of Integrated IoT Systems** → Designing IoT solutions by integrating devices and sensors for real-time data collection and monitoring.
+## Projects &nbsp; <img src="https://raw.githubusercontent.com/iasmiin/iasmiin/main/notebook.svg" width="25">
 
-<img src="https://raw.githubusercontent.com/iasmiin/iasmiin/main/bar-chart.svg" width="15"> &nbsp; **Analytical Tools in GIS (Geographic Information Systems)** → Developing custom Python tools within QGIS to perform advanced geoprocessing and spatial analysis, transforming complex data into actionable, strategic insights.
-
-<img src="https://raw.githubusercontent.com/iasmiin/iasmiin/main/cloud.png" width="15.5"> &nbsp; **Cloud API Deployment** → Optimizing system scalability and performance by deploying APIs in the cloud, ensuring high availability and reliability.
+- **[Synthetic Data Generation Tool for Blender](https://github.com/iasmiin/blender-data-generation-tool)** (final year project, 2023): Blender add-on in Python that automates the generation of synthetic image datasets of machine elements for training deep learning models.
+- **Position Control and Supervision of a Servopneumatic System** (team project, IFSC, 2022): system identification in MATLAB, design of P and PI controllers for a pneumatic positioner, and a supervisory system in Elipse E3 connected to LabVIEW via Modbus.
 
 ## Contact &nbsp; <img src="https://raw.githubusercontent.com/iasmiin/iasmiin/main/mailbox.svg" width="25">
-- **LinkedIn**: [Iasmin Bordin](https://www.linkedin.com/in/iasmin-bordin-b38487222/)  
-- **GitHub**: [iasmiin](https://github.com/iasmiin)  
-
-<!--
-**iasmiin/iasmiin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **LinkedIn**: [Iasmin Bordin](https://www.linkedin.com/in/iasmin-bordin-b38487222/)
