@@ -40,7 +40,7 @@ Federal Institute of Education, Science, and Technology of Santa Catarina (IFSC)
 ## Projects &nbsp; <img src="https://raw.githubusercontent.com/iasmiin/iasmiin/main/notebook.svg" width="25">
 
 - **[Synthetic Data Generation Tool for Blender](https://github.com/iasmiin/blender-data-generation-tool)** (final year project, 2023): Blender add-on in Python that automates the generation of synthetic image datasets of machine elements for training deep learning models.
-- **Position Control and Supervision of a Servopneumatic System** (team project, IFSC, 2022): system identification in MATLAB, design of P and PI controllers for a pneumatic positioner, and a supervisory system in Elipse E3 connected to LabVIEW via Modbus.
+- **Position Control and Supervision of a Servopneumatic System** (team project, IFSC, 2022): system identification in MATLAB, design of P, PI and PID controllers for a pneumatic positioner, and a supervisory system in Elipse E3 connected to LabVIEW via Modbus.
 
 ## Contact &nbsp; <img src="https://raw.githubusercontent.com/iasmiin/iasmiin/main/mailbox.svg" width="25">
 - **LinkedIn**: [Iasmin Bordin](https://www.linkedin.com/in/iasmin-bordin-b38487222/)
